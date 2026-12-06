@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg width="800" height="300" viewBox="0 0 800 300" role="img" xmlns="http://www.w3.org/2000/svg">
+  <title>Reviewer pathway from training to certification</title>
+  <desc>Five steps in a row: Lead Reviewer training, calibration workshop, independence training, supervised reviews with calibration, and panel decision leading to the badge.</desc>
+  <rect x="0" y="0" width="800" height="300" fill="#FFFFFF"/>
+  <g font-family="Open Sans, Arial, sans-serif" font-size="14" fill="#02375B" text-anchor="middle">
+    <rect x="20" y="100" width="130" height="90" rx="6" fill="#F1F5F8" stroke="#02375B" stroke-width="2"/>
+    <text x="85" y="140">ICB-R01</text><text x="85" y="160">Lead Reviewer</text><text x="85" y="178">training</text>
+    <rect x="175" y="100" width="130" height="90" rx="6" fill="#F1F5F8" stroke="#02375B" stroke-width="2"/>
+    <text x="240" y="140">ICB-R02</text><text x="240" y="160">Calibration</text><text x="240" y="178">workshop</text>
+    <rect x="330" y="100" width="130" height="90" rx="6" fill="#F1F5F8" stroke="#02375B" stroke-width="2"/>
+    <text x="395" y="140">ICB-R04</text><text x="395" y="160">Independence</text><text x="395" y="178">and conflicts</text>
+    <rect x="485" y="100" width="150" height="90" rx="6" fill="#B1CF37" stroke="#02375B" stroke-width="2"/>
+    <text x="560" y="135">ICB-V05</text><text x="560" y="155">Two supervised</text><text x="560" y="173">reviews and</text><text x="560" y="191">calibration</text>
+    <rect x="660" y="100" width="120" height="90" rx="6" fill="#02375B" stroke="#02375B" stroke-width="2"/>
+    <text x="720" y="140" fill="#FFFFFF">Panel</text><text x="720" y="160" fill="#FFFFFF">decision and</text><text x="720" y="178" fill="#FFFFFF">badge</text>
+    <g stroke="#02375B" stroke-width="2" fill="none">
+      <path d="M150 145 L175 145"/><path d="M305 145 L330 145"/><path d="M460 145 L485 145"/><path d="M635 145 L660 145"/>
+    </g>
+    <text x="400" y="50" font-size="16">Reviewer pathway: from training to certification</text>
+    <text x="400" y="250" fill="#4F6576">Prerequisites on the left, work-based validation in the centre, decision on the right</text>
+  </g>
+</svg>

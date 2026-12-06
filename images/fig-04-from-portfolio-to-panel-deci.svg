@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg width="800" height="330" viewBox="0 0 800 330" role="img" xmlns="http://www.w3.org/2000/svg">
+  <title>From portfolio to panel decision</title>
+  <desc>Three evidence sources feed the portfolio: supervisor reports, calibration record, and independence and confidentiality declarations. The portfolio goes to the panel, which holds a professional discussion and issues a decision.</desc>
+  <rect x="0" y="0" width="800" height="330" fill="#FFFFFF"/>
+  <g font-family="Open Sans, Arial, sans-serif" font-size="14" fill="#02375B" text-anchor="middle">
+    <text x="400" y="35" font-size="16">Three evidence sources lead to one panel decision</text>
+    <rect x="30" y="70" width="210" height="60" rx="6" fill="#F1F5F8" stroke="#02375B" stroke-width="2"/><text x="135" y="105">Supervisor reports (2)</text>
+    <rect x="30" y="150" width="210" height="60" rx="6" fill="#F1F5F8" stroke="#02375B" stroke-width="2"/><text x="135" y="185">Calibration record</text>
+    <rect x="30" y="230" width="210" height="60" rx="6" fill="#F1F5F8" stroke="#02375B" stroke-width="2"/><text x="135" y="265">Independence declarations</text>
+    <rect x="300" y="130" width="170" height="80" rx="6" fill="#02375B" stroke="#02375B" stroke-width="2"/>
+    <text x="385" y="165" fill="#FFFFFF">Your portfolio</text><text x="385" y="185" fill="#FFFFFF">with cross-reference</text>
+    <rect x="530" y="130" width="240" height="80" rx="6" fill="#B1CF37" stroke="#02375B" stroke-width="2"/>
+    <text x="650" y="162">Panel: portfolio review,</text><text x="650" y="182">professional discussion,</text><text x="650" y="202">decision</text>
+    <g stroke="#02375B" stroke-width="2" fill="none">
+      <path d="M240 100 L270 100 L270 160 L300 160"/>
+      <path d="M240 180 L300 180"/>
+      <path d="M240 260 L270 260 L270 200 L300 200"/>
+      <path d="M470 170 L530 170"/>
+    </g>
+  </g>
+</svg>

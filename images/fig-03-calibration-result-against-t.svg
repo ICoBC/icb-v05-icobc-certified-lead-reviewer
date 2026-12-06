@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg width="800" height="330" viewBox="0 0 800 330" role="img" xmlns="http://www.w3.org/2000/svg">
+  <title>Calibration result against tolerance band</title>
+  <desc>A horizontal scale from lower than reference to higher than reference. A shaded band in the middle marks the tolerance. Three labelled points show one result inside the band and two outside, with a note that results outside tolerance need follow-up. Values are illustrative.</desc>
+  <rect x="0" y="0" width="800" height="330" fill="#FFFFFF"/>
+  <g font-family="Open Sans, Arial, sans-serif" font-size="14" fill="#02375B" text-anchor="middle">
+    <text x="400" y="35" font-size="16">Calibration result against the tolerance band (illustrative)</text>
+    <rect x="280" y="90" width="240" height="120" rx="6" fill="#B1CF37" stroke="#02375B" stroke-width="2"/>
+    <text x="400" y="115">Tolerance band</text>
+    <line x1="60" y1="190" x2="740" y2="190" stroke="#02375B" stroke-width="2"/>
+    <line x1="400" y1="130" x2="400" y2="200" stroke="#02375B" stroke-width="2" stroke-dasharray="6 4"/>
+    <text x="400" y="150" font-size="14">Reference judgement</text>
+    <text x="90" y="225" fill="#4F6576">Rated lower than reference</text>
+    <text x="710" y="225" fill="#4F6576">Rated higher than reference</text>
+    <circle cx="410" cy="190" r="10" fill="#02375B"/>
+    <text x="410" y="170">A: inside</text>
+    <circle cx="140" cy="190" r="10" fill="#F78222" stroke="#02375B" stroke-width="2"/>
+    <text x="140" y="170">B: outside</text>
+    <circle cx="660" cy="190" r="10" fill="#F78222" stroke="#02375B" stroke-width="2"/>
+    <text x="660" y="170">C: outside</text>
+    <rect x="200" y="255" width="400" height="50" rx="6" fill="#F1F5F8" stroke="#D8E2E9" stroke-width="2"/>
+    <text x="400" y="285">Outside the band: record it and agree follow-up</text>
+  </g>
+</svg>

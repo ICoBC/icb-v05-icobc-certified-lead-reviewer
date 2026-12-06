@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg width="800" height="330" viewBox="0 0 800 330" role="img" xmlns="http://www.w3.org/2000/svg">
+  <title>Evidence points across a supervised review</title>
+  <desc>Four stages of a review in a row: plan, collect evidence, report, and close. Under each stage is the evidence you keep: declaration and plan, evidence log, report drafts, supervisor report. A bar below shows the supervisor observing throughout.</desc>
+  <rect x="0" y="0" width="800" height="330" fill="#FFFFFF"/>
+  <g font-family="Open Sans, Arial, sans-serif" font-size="14" fill="#02375B" text-anchor="middle">
+    <text x="400" y="35" font-size="16">One review, four evidence points</text>
+    <rect x="30" y="60" width="160" height="60" rx="6" fill="#B1CF37" stroke="#02375B" stroke-width="2"/><text x="110" y="95">1. Plan</text>
+    <rect x="220" y="60" width="160" height="60" rx="6" fill="#B1CF37" stroke="#02375B" stroke-width="2"/><text x="300" y="95">2. Collect evidence</text>
+    <rect x="410" y="60" width="160" height="60" rx="6" fill="#B1CF37" stroke="#02375B" stroke-width="2"/><text x="490" y="95">3. Report</text>
+    <rect x="600" y="60" width="160" height="60" rx="6" fill="#B1CF37" stroke="#02375B" stroke-width="2"/><text x="680" y="95">4. Close</text>
+    <rect x="30" y="150" width="160" height="80" rx="6" fill="#F1F5F8" stroke="#D8E2E9" stroke-width="2"/>
+    <text x="110" y="175">Declaration,</text><text x="110" y="195">scope, plan</text><text x="110" y="215">with AI note</text>
+    <rect x="220" y="150" width="160" height="80" rx="6" fill="#F1F5F8" stroke="#D8E2E9" stroke-width="2"/>
+    <text x="300" y="175">Evidence log,</text><text x="300" y="195">working notes,</text><text x="300" y="215">issuer contacts</text>
+    <rect x="410" y="150" width="160" height="80" rx="6" fill="#F1F5F8" stroke="#D8E2E9" stroke-width="2"/>
+    <text x="490" y="175">Findings traced</text><text x="490" y="195">to criteria,</text><text x="490" y="215">report drafts</text>
+    <rect x="600" y="150" width="160" height="80" rx="6" fill="#F1F5F8" stroke="#D8E2E9" stroke-width="2"/>
+    <text x="680" y="175">Final report,</text><text x="680" y="195">supervisor</text><text x="680" y="215">report</text>
+    <g stroke="#02375B" stroke-width="2"><path d="M110 120 L110 150"/><path d="M300 120 L300 150"/><path d="M490 120 L490 150"/><path d="M680 120 L680 150"/></g>
+    <rect x="30" y="260" width="730" height="40" rx="6" fill="#5DCAE7" stroke="#02375B" stroke-width="2"/>
+    <text x="395" y="285">Supervisor observes and advises throughout</text>
+  </g>
+</svg>

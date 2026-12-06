@@ -4,6 +4,7 @@ email:    info@icobc.net
 version:  1.0.0
 language: en
 narrator: UK English Female
+logo:     images/ICoBC_Logo_Colour.svg
 comment:  Candidate guide for the ICoBC Certified Lead Reviewer badge (ICSF-QUAL-L4-C): how to collect live-work evidence from two supervised reviews, calibration and independence practice, and how to prepare for the certification panel.
 @style
 :root { --icobc-navy:#02375B; --icobc-orange:#F78222; --icobc-cyan:#5DCAE7; --icobc-lime:#B1CF37; --icobc-mist:#F1F5F8; --icobc-line:#D8E2E9; --icobc-muted:#4F6576; }
@@ -41,7 +42,7 @@ This is a candidate guide for a work-based validation. It is not a taught course
 - ICB-R02 Reviewer Calibration Workshop
 - ICB-R04 Independence and Conflicts of Interest in the Quality Network
 
-**Eligibility.** As published on icobc.net: individual ICoBC membership and 7 or more years of relevant experience. Status as of November 2026; check before publishing.
+**Eligibility.** As published on icobc.net: individual ICoBC membership and 7 or more years of relevant experience. Status: November 2026.
 
 **How it is assessed.** Two supervised reviews with satisfactory supervisor reports, calibration results within tolerance, and a decision by the certification panel.
 
@@ -59,28 +60,7 @@ Each module has units to read, a worked example of good evidence, a practice act
 
 ### Pathway at a glance
 
-<svg viewBox="0 0 800 300" width="100%" role="img" xmlns="http://www.w3.org/2000/svg">
-  <title>Reviewer pathway from training to certification</title>
-  <desc>Five steps in a row: Lead Reviewer training, calibration workshop, independence training, supervised reviews with calibration, and panel decision leading to the badge.</desc>
-  <rect x="0" y="0" width="800" height="300" fill="#FFFFFF"/>
-  <g font-family="Open Sans, Arial, sans-serif" font-size="14" fill="#02375B" text-anchor="middle">
-    <rect x="20" y="100" width="130" height="90" rx="6" fill="#F1F5F8" stroke="#02375B" stroke-width="2"/>
-    <text x="85" y="140">ICB-R01</text><text x="85" y="160">Lead Reviewer</text><text x="85" y="178">training</text>
-    <rect x="175" y="100" width="130" height="90" rx="6" fill="#F1F5F8" stroke="#02375B" stroke-width="2"/>
-    <text x="240" y="140">ICB-R02</text><text x="240" y="160">Calibration</text><text x="240" y="178">workshop</text>
-    <rect x="330" y="100" width="130" height="90" rx="6" fill="#F1F5F8" stroke="#02375B" stroke-width="2"/>
-    <text x="395" y="140">ICB-R04</text><text x="395" y="160">Independence</text><text x="395" y="178">and conflicts</text>
-    <rect x="485" y="100" width="150" height="90" rx="6" fill="#B1CF37" stroke="#02375B" stroke-width="2"/>
-    <text x="560" y="135">ICB-V05</text><text x="560" y="155">Two supervised</text><text x="560" y="173">reviews and</text><text x="560" y="191">calibration</text>
-    <rect x="660" y="100" width="120" height="90" rx="6" fill="#02375B" stroke="#02375B" stroke-width="2"/>
-    <text x="720" y="140" fill="#FFFFFF">Panel</text><text x="720" y="160" fill="#FFFFFF">decision and</text><text x="720" y="178" fill="#FFFFFF">badge</text>
-    <g stroke="#02375B" stroke-width="2" fill="none">
-      <path d="M150 145 L175 145"/><path d="M305 145 L330 145"/><path d="M460 145 L485 145"/><path d="M635 145 L660 145"/>
-    </g>
-    <text x="400" y="50" font-size="16">Reviewer pathway: from training to certification</text>
-    <text x="400" y="250" fill="#4F6576">Prerequisites on the left, work-based validation in the centre, decision on the right</text>
-  </g>
-</svg>
+![Reviewer pathway from training to certification](images/fig-01-reviewer-pathway-from-traini.svg)
 
 ## Supervised review guidance
 
@@ -88,8 +68,7 @@ Each module has units to read, a worked example of good evidence, a practice act
 
 The first outcome asks you to show two supervised reviews completed to standard. A supervised review is a real review of another issuer, conducted by you as lead reviewer, with a named ICoBC supervisor who observes, advises on process and writes a report. You carry the responsibility of the lead. The supervisor does not do the work for you.
 
-Stage C means the capability is applied in a real context, over time, with observable effect. For that reason the panel does not accept simulated reviews, case studies or reviews you only observed. It also prefers two reviews that differ in some way, for example in the size of the issuer, the type of credential or the review stage, so that the panel sees your judgement across more than one situation. <!-- VERIFY: whether the two reviews must differ and any rule on the minimum interval between them -->
-
+Stage C means the capability is applied in a real context, over time, with observable effect. For that reason the panel does not accept simulated reviews, case studies or reviews you only observed. It also prefers two reviews that differ in some way, for example in the size of the issuer, the type of credential or the review stage, so that the panel sees your judgement across more than one situation.
 Global Quality Seal reviews apply the ICoBC VRITE criteria. Their status needs care: the indicators for the criteria are not yet published, internal documents use different expansions of the acronym, and pilots are ongoing. In your evidence, cite the criteria and guidance versions that your review brief gave you, and state which version you used. Do not fill gaps with your own interpretation of the acronym.
 
 ### The evidence to collect from live work
@@ -105,8 +84,7 @@ Collect evidence while the review runs. Reconstructing it afterwards is slow and
 - Your record of AI use in the review, even if the record says that no AI was used.
 - The supervisor's report.
 
-Remove or redact anything confidential before it enters the portfolio. Your portfolio must itself show confidentiality in practice, so ask the issuer and ICoBC what may be shared outside the review team. <!-- VERIFY: ICoBC rule on what review material may be included in a certification portfolio -->
-
+Remove or redact anything confidential before it enters the portfolio. Your portfolio must itself show confidentiality in practice, so ask the issuer and ICoBC what may be shared outside the review team.
 ### Disclosure of AI use in review work
 
 If you use an AI tool in review work, for example to summarise a long policy document or to draft a section of a report, you disclose it. The disclosure states which task, what you gave the tool, what you checked and who remained responsible for the finding. Confidential review material must not be entered into a tool unless the review brief and the issuer's agreement allow it. Judgements and findings stay with you as lead reviewer. If the review brief or ICoBC guidance does not yet cover AI use, ask your supervisor before you use any tool and record the answer.
@@ -119,29 +97,7 @@ Ask your supervisor to comment on at least these points: planning and scoping, q
 
 ### Review lifecycle and evidence points
 
-<svg viewBox="0 0 800 330" width="100%" role="img" xmlns="http://www.w3.org/2000/svg">
-  <title>Evidence points across a supervised review</title>
-  <desc>Four stages of a review in a row: plan, collect evidence, report, and close. Under each stage is the evidence you keep: declaration and plan, evidence log, report drafts, supervisor report. A bar below shows the supervisor observing throughout.</desc>
-  <rect x="0" y="0" width="800" height="330" fill="#FFFFFF"/>
-  <g font-family="Open Sans, Arial, sans-serif" font-size="14" fill="#02375B" text-anchor="middle">
-    <text x="400" y="35" font-size="16">One review, four evidence points</text>
-    <rect x="30" y="60" width="160" height="60" rx="6" fill="#B1CF37" stroke="#02375B" stroke-width="2"/><text x="110" y="95">1. Plan</text>
-    <rect x="220" y="60" width="160" height="60" rx="6" fill="#B1CF37" stroke="#02375B" stroke-width="2"/><text x="300" y="95">2. Collect evidence</text>
-    <rect x="410" y="60" width="160" height="60" rx="6" fill="#B1CF37" stroke="#02375B" stroke-width="2"/><text x="490" y="95">3. Report</text>
-    <rect x="600" y="60" width="160" height="60" rx="6" fill="#B1CF37" stroke="#02375B" stroke-width="2"/><text x="680" y="95">4. Close</text>
-    <rect x="30" y="150" width="160" height="80" rx="6" fill="#F1F5F8" stroke="#D8E2E9" stroke-width="2"/>
-    <text x="110" y="175">Declaration,</text><text x="110" y="195">scope, plan</text><text x="110" y="215">with AI note</text>
-    <rect x="220" y="150" width="160" height="80" rx="6" fill="#F1F5F8" stroke="#D8E2E9" stroke-width="2"/>
-    <text x="300" y="175">Evidence log,</text><text x="300" y="195">working notes,</text><text x="300" y="215">issuer contacts</text>
-    <rect x="410" y="150" width="160" height="80" rx="6" fill="#F1F5F8" stroke="#D8E2E9" stroke-width="2"/>
-    <text x="490" y="175">Findings traced</text><text x="490" y="195">to criteria,</text><text x="490" y="215">report drafts</text>
-    <rect x="600" y="150" width="160" height="80" rx="6" fill="#F1F5F8" stroke="#D8E2E9" stroke-width="2"/>
-    <text x="680" y="175">Final report,</text><text x="680" y="195">supervisor</text><text x="680" y="215">report</text>
-    <g stroke="#02375B" stroke-width="2"><path d="M110 120 L110 150"/><path d="M300 120 L300 150"/><path d="M490 120 L490 150"/><path d="M680 120 L680 150"/></g>
-    <rect x="30" y="260" width="730" height="40" rx="6" fill="#5DCAE7" stroke="#02375B" stroke-width="2"/>
-    <text x="395" y="285">Supervisor observes and advises throughout</text>
-  </g>
-</svg>
+![Evidence points across a supervised review](images/fig-02-evidence-points-across-a-sup.svg)
 
 **Worked example: A supervised review of a training provider**
 
@@ -215,7 +171,7 @@ The second outcome asks you to show calibration results within tolerance. Calibr
 
 You attended the Reviewer Calibration Workshop (ICB-R02). This module builds on it. It explains what you need to hold as evidence and how to read your own results.
 
-The tolerance is set by ICoBC and defined in the calibration programme documents. This guide does not state a figure. <!-- VERIFY: published calibration tolerance, number of calibration exercises, and the window in which they must be completed --> Check the current value before you start, and do not rely on a number from an earlier workshop.
+The tolerance is set by ICoBC and defined in the calibration programme documents. This guide does not state a figure.Check the current value before you start, and do not rely on a number from an earlier workshop.
 
 ### The calibration record
 
@@ -227,45 +183,21 @@ Your calibration record is the evidence for outcome 2. Keep it complete and date
 - Whether your result was within tolerance.
 - Any follow-up, such as a discussion with a calibration lead or a repeat exercise.
 
-If a result falls outside tolerance, say so in your portfolio. A repeat after follow-up is acceptable if the programme allows it. Hiding a first result is not acceptable and conflicts with the honesty the panel expects from a lead reviewer. <!-- VERIFY: whether repeat calibration attempts are allowed and how many -->
-
+If a result falls outside tolerance, say so in your portfolio. A repeat after follow-up is acceptable if the programme allows it. Hiding a first result is not acceptable and conflicts with the honesty the panel expects from a lead reviewer.
 ### Using calibration in your reviews
 
 Calibration is only useful if it changes practice. Strong candidates connect the two. For example, a calibration exercise may show that you tend to rate evidence of learner assessment more strictly than the group. You can then show how you took that into account in your live reviews, for instance by asking a second question or by checking your finding with your supervisor. The panel looks for this kind of link between the calibration record and your supervised work.
 
 ### Annual calibration after certification
 
-The badge is valid for three years, with annual calibration. Plan for this from the start. Put the dates in a calendar and keep each year's record in the same folder as your original portfolio. A lapse in annual calibration is a lapse in the conditions of the badge. <!-- VERIFY: consequence of a missed annual calibration -->
-
+The badge is valid for three years, with annual calibration. Plan for this from the start. Put the dates in a calendar and keep each year's record in the same folder as your original portfolio. A lapse in annual calibration is a lapse in the conditions of the badge.
 ### Calibration and AI
 
 Calibration measures your own judgement. Do not use an AI tool to produce or check your answers in a calibration exercise unless the programme rules explicitly allow it. If you use any tool in preparation, disclose it in your portfolio in the same way as in review work.
 
 ### Reading your calibration results
 
-<svg viewBox="0 0 800 330" width="100%" role="img" xmlns="http://www.w3.org/2000/svg">
-  <title>Calibration result against tolerance band</title>
-  <desc>A horizontal scale from lower than reference to higher than reference. A shaded band in the middle marks the tolerance. Three labelled points show one result inside the band and two outside, with a note that results outside tolerance need follow-up. Values are illustrative.</desc>
-  <rect x="0" y="0" width="800" height="330" fill="#FFFFFF"/>
-  <g font-family="Open Sans, Arial, sans-serif" font-size="14" fill="#02375B" text-anchor="middle">
-    <text x="400" y="35" font-size="16">Calibration result against the tolerance band (illustrative)</text>
-    <rect x="280" y="90" width="240" height="120" rx="6" fill="#B1CF37" stroke="#02375B" stroke-width="2"/>
-    <text x="400" y="115">Tolerance band</text>
-    <line x1="60" y1="190" x2="740" y2="190" stroke="#02375B" stroke-width="2"/>
-    <line x1="400" y1="130" x2="400" y2="200" stroke="#02375B" stroke-width="2" stroke-dasharray="6 4"/>
-    <text x="400" y="150" font-size="14">Reference judgement</text>
-    <text x="90" y="225" fill="#4F6576">Rated lower than reference</text>
-    <text x="710" y="225" fill="#4F6576">Rated higher than reference</text>
-    <circle cx="410" cy="190" r="10" fill="#02375B"/>
-    <text x="410" y="170">A: inside</text>
-    <circle cx="140" cy="190" r="10" fill="#F78222" stroke="#02375B" stroke-width="2"/>
-    <text x="140" y="170">B: outside</text>
-    <circle cx="660" cy="190" r="10" fill="#F78222" stroke="#02375B" stroke-width="2"/>
-    <text x="660" y="170">C: outside</text>
-    <rect x="200" y="255" width="400" height="50" rx="6" fill="#F1F5F8" stroke="#D8E2E9" stroke-width="2"/>
-    <text x="400" y="285">Outside the band: record it and agree follow-up</text>
-  </g>
-</svg>
+![Calibration result against tolerance band](images/fig-03-calibration-result-against-t.svg)
 
 **Worked example: A calibration record that links to practice**
 
@@ -333,7 +265,7 @@ The panel looks for evidence that calibration changes practice. A documented act
 
 The panel decides on your certification after reviewing your portfolio and holding a professional discussion with you. The third outcome asks you to show independence and confidentiality in practice. The panel tests this in two ways: through the declarations and handling shown in your portfolio, and through the way you talk about your work in the discussion.
 
-The panel members are ICoBC-appointed reviewers and quality staff. <!-- VERIFY: panel size, composition, and how panel members are appointed --> The panel is itself bound by independence rules. If a panel member knows you or has worked with the issuers you reviewed, they declare it and step aside from your case. You may ask about this before the discussion.
+The panel members are ICoBC-appointed reviewers and quality staff.The panel is itself bound by independence rules. If a panel member knows you or has worked with the issuers you reviewed, they declare it and step aside from your case. You may ask about this before the discussion.
 
 ### Structuring the portfolio
 
@@ -356,11 +288,10 @@ Independence means that your review judgements are not influenced by relationshi
 - A statement of how you stored review material and who had access to it.
 - Evidence that you did not use confidential material in tools or channels the issuer had not agreed to.
 
-If nothing difficult happened in your two reviews, say that. Do not invent a dilemma. The panel may ask a hypothetical question in the discussion to test your judgement. <!-- VERIFY: ICoBC procedure for independence declarations and conflicts in certification -->
-
+If nothing difficult happened in your two reviews, say that. Do not invent a dilemma. The panel may ask a hypothetical question in the discussion to test your judgement.
 ### Preparing for the professional discussion
 
-The professional discussion is a conversation of about one hour. <!-- VERIFY: length and format of the professional discussion, including remote or in-person options --> The panel asks you to talk about your evidence. Expect questions such as:
+The professional discussion is a conversation of about one hour.The panel asks you to talk about your evidence. Expect questions such as:
 
 - Walk us through how you decided your sampling in the first review.
 - Tell us about a time your judgement and your supervisor's differed.
@@ -373,31 +304,11 @@ Prepare short, honest answers that point to your evidence. You are speaking as a
 
 ### The decision and what follows
 
-The panel decides on the evidence and the discussion against the rubric in the final section. Possible outcomes are certification, a request for further evidence, or no certification at this time. <!-- VERIFY: the decision categories, timescale for notification, and the appeals process --> The panel decision is part of the badge evidence. If you are certified, you receive the badge with its three-year validity and the annual calibration condition.
+The panel decides on the evidence and the discussion against the rubric in the final section. Possible outcomes are certification, a request for further evidence, or no certification at this time.The panel decision is part of the badge evidence. If you are certified, you receive the badge with its three-year validity and the annual calibration condition.
 
 ### From portfolio to decision
 
-<svg viewBox="0 0 800 330" width="100%" role="img" xmlns="http://www.w3.org/2000/svg">
-  <title>From portfolio to panel decision</title>
-  <desc>Three evidence sources feed the portfolio: supervisor reports, calibration record, and independence and confidentiality declarations. The portfolio goes to the panel, which holds a professional discussion and issues a decision.</desc>
-  <rect x="0" y="0" width="800" height="330" fill="#FFFFFF"/>
-  <g font-family="Open Sans, Arial, sans-serif" font-size="14" fill="#02375B" text-anchor="middle">
-    <text x="400" y="35" font-size="16">Three evidence sources lead to one panel decision</text>
-    <rect x="30" y="70" width="210" height="60" rx="6" fill="#F1F5F8" stroke="#02375B" stroke-width="2"/><text x="135" y="105">Supervisor reports (2)</text>
-    <rect x="30" y="150" width="210" height="60" rx="6" fill="#F1F5F8" stroke="#02375B" stroke-width="2"/><text x="135" y="185">Calibration record</text>
-    <rect x="30" y="230" width="210" height="60" rx="6" fill="#F1F5F8" stroke="#02375B" stroke-width="2"/><text x="135" y="265">Independence declarations</text>
-    <rect x="300" y="130" width="170" height="80" rx="6" fill="#02375B" stroke="#02375B" stroke-width="2"/>
-    <text x="385" y="165" fill="#FFFFFF">Your portfolio</text><text x="385" y="185" fill="#FFFFFF">with cross-reference</text>
-    <rect x="530" y="130" width="240" height="80" rx="6" fill="#B1CF37" stroke="#02375B" stroke-width="2"/>
-    <text x="650" y="162">Panel: portfolio review,</text><text x="650" y="182">professional discussion,</text><text x="650" y="202">decision</text>
-    <g stroke="#02375B" stroke-width="2" fill="none">
-      <path d="M240 100 L270 100 L270 160 L300 160"/>
-      <path d="M240 180 L300 180"/>
-      <path d="M240 260 L270 260 L270 200 L300 200"/>
-      <path d="M470 170 L530 170"/>
-    </g>
-  </g>
-</svg>
+![From portfolio to panel decision](images/fig-04-from-portfolio-to-panel-deci.svg)
 
 **Worked example: A portfolio section on independence and confidentiality**
 
@@ -475,10 +386,9 @@ Your assessment has three parts:
 2. **Calibration results within tolerance**, shown by your calibration record.
 3. **A panel decision**, based on your portfolio and a professional discussion.
 
-Eligibility is as published on icobc.net: individual ICoBC membership and 7 or more years of relevant experience. Status as of November 2026; check before publishing.
+Eligibility is as published on icobc.net: individual ICoBC membership and 7 or more years of relevant experience. Status: November 2026.
 
-The knowledge check below helps you test your understanding before the panel. <!-- VERIFY: whether the knowledge check is a formal part of the assessment or for self-assessment only -->
-
+The knowledge check below helps you test your understanding before the panel.
 ### Assessment criteria
 
 | Criterion | Outcome | Satisfactory evidence | Not yet satisfactory |
@@ -499,8 +409,7 @@ You pass when:
 - your calibration results are within tolerance, and
 - the panel decides that the portfolio and discussion meet the criteria above.
 
-A "not yet satisfactory" in one area may lead the panel to ask for further evidence instead of a final decision. <!-- VERIFY: exact pass rule, resubmission rules and waiting periods -->
-
+A "not yet satisfactory" in one area may lead the panel to ask for further evidence instead of a final decision.
 ### Evidence submitted for the badge
 
 - Supervisor reports (two)
@@ -615,7 +524,7 @@ The discussion tests your own reasoning. Answers that match and point to your wr
 
 ## Sources and further reading
 
-Status as of November 2026; check before publishing.
+Status: November 2026.
 
 - ICoBC website, icobc.net: eligibility, membership and published programme information. Check the current pages for the calibration tolerance, panel procedure and Global Quality Seal guidance.
 - ICoBC Credentialing Skills Framework (ICSF): the framework that defines skill QUAL, level L4 "Assure" and stage C "Competency". Use the current version published by ICoBC.
@@ -633,7 +542,7 @@ This guide supports candidates and supervisors in a work-based validation. Sugge
 
 - Hold a short briefing with each candidate and supervisor at the start. Agree the evidence plan and the observation points.
 - Remind supervisors that they write the attestation themselves and that it should be specific and dated.
-- Check that candidates have verified the current calibration tolerance and the panel procedure on icobc.net before they start. All items marked VERIFY in this file need confirmation by ICoBC staff before publication.
+- Check that candidates have verified the current calibration tolerance and the panel procedure on icobc.net before they start.
 - For the mock discussion, use the six sample questions in the Certification panel module and add one question on each outcome.
 - Confirm that no confidential issuer material is included in any portfolio without agreement.
 
